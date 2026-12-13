@@ -1,6 +1,6 @@
 # TizenTube (copia modificada)
 
-Basada en reisxd/TizenTube 1.15.2 (GPL-3.0). Cambios (diciembre 2026): se carga antes que la web y muestra un aviso si se cuela un anuncio.
+Basada en reisxd/TizenTube 1.15.2 (GPL-3.0). Cambios (diciembre 2026): muestra un aviso si se cuela un anuncio.
 
 # ▶️ TizenTube
 <p align="center">
